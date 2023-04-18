@@ -18,7 +18,11 @@ De uitkomst hiervan is te zien op deze pagina.
 
 [Uitslag Pagespeed Insights Desktop](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=desktop)
 
-### Metrics
+## Metrics
+
+### LCP 
+
+LCP staat voor The Largest Contentful Paint. LCP betekent als het ware de laadsnelheid van een webpagina, maar dan vooral naar het grootste zichtbare element tot de hele pagina volledig is geladen. 
 
 
 
