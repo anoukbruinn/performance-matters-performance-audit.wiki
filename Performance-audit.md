@@ -5,3 +5,18 @@ Ik heb eerst om te beginnen de uitleg gelezen in de INSTRUCTIONS.
 ***
 
 Daarna heb ik een website uitgekozen om te testen in Pagespeed Insights.
+
+De website die ik heb uitgekozen is Wikipedia. [Wikipedia](https://nl.wikipedia.org/wiki/Hoofdpagina)
+
+## Testen🦋
+
+Nadat ik de website Wikipedia heb getest op [PageSpeed Insights](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=mobile)
+
+De uitkomst hiervan is te zien op deze pagina. 
+
+[Uitslag PageSpeed Insights Mobiel](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=mobile)
+
+[Uitslag Pagespeed Insights Desktop](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=desktop)
+
+
+
