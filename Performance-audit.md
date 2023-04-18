@@ -18,5 +18,9 @@ De uitkomst hiervan is te zien op deze pagina.
 
 [Uitslag Pagespeed Insights Desktop](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=desktop)
 
+### Metrics
+
+
+
 
 
