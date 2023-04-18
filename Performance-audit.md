@@ -30,7 +30,40 @@ Als dit wel had gemoeten dan zou dit kunnen door de grootte van de stylesheet aa
 
 ### CLS 
 
-CLS staat voor Cumulative Layout Shift. 
+CLS staat voor Cumulative Layout Shift. CLS is een indicator die meet/berekent hoeveel visuele stabiliteit er is op een webpagina tijdens het laden. Het meet de stabiliteit, deze moet tussen de 0 en de 0,1 zitten. Met stabiliteit wordt er bedoeld dat er geen beweging in de layout moet komen. 
+
+De CLS voor deze pagina is 0,1. Deze is dus goed. Als deze niet goed zou zijn, dan zijn er wel oplossingen. Je moet altijd eerst een aantal dingen checken. Bijvoorbeeld Afbeeldingen zonder afmetingen, Advertenties, insluitingen en iframes zonder dimensies, Dynamisch geïnjecteerde inhoud en nog veel meer dingen. Als deze opgelost worden dan zou het al kunnen verbeteren.
+
+### FCP
+
+FCP staat voor First Contentful Paint. Makkelijker gezegd betekent dit de meetsnelheid van het komen op de website en wanneer er iets te zien is. 
+
+De uitslag van deze pagina is 1,2. Een goede score is tussen de 0 en 1,8. Deze score is dus goed. Er hoeft niks verbeterd te worden. Als dit wel zo zou zijn dan zou dat op deze manier kunnen. Je zou je de prestatie audit Lighthouse uit kunnen voeren. Hierin staat duidelijk alles waar je dan aandacht moet besteden.
+
+### SI
+
+SI staat voor Speed Index, een meetinstrument voor een website. Het bepaalt de laadtijd van zichtbare delen op de pagina. Deze kan je bijvoorbeeld ook zien in Lighthouse. Speed index is belangrijk bij de SEO samen met de TTI en FCP. Hiermee kan je de website optimaliseren.
+
+De SI van deze website is 1,0. Deze is dus goed, als het niet goed zou zijn dan zou je deze kunnen verbeteren door bijvoorbeeld: 
+* Afbeeldingen optimaliseren
+* Serverreactietijd verlagen (TTFB)
+* CDN gebruiken ( CDN staat voor Content Delivery Network) dit verdeeld de content over verschillende servers. 
+
+### TBT
+
+TBT staat voor Total Blocking Time. De TBT van deze website is 10 ms. Dit is goed. Dit is een meetmethode voor het laden van een pagina. Het meet hoelang het duurt voordat er voorbij een blokkade is. 
+
+Als deze verbeterd moet worden zijn er een aantal punten waar je aan kunt denken.   
+* Zo min mogelijk JavaScript.
+* Verwijder niet gebruikte Google Fonts.
+* Gebruik zo min mogelijk externe scripts. 
+* etc.
+
+## Uitslag test 
+
+<img width="600" alt="Scherm­afbeelding 2023-04-18 om 14 49 24" src="https://user-images.githubusercontent.com/112856687/232857952-1dade2cc-cb27-402e-9a41-8896ed0ed004.png">
+
+
 
 
 
