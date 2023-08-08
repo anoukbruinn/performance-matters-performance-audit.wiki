@@ -18,6 +18,9 @@ De uitkomst hiervan is te zien op deze pagina.
 
 [Uitslag Pagespeed Insights Desktop](https://pagespeed.web.dev/analysis/https-nl-wikipedia-org-wiki-Hoofdpagina/hk9bkid1ps?form_factor=desktop)
 
+<img width="700" alt="Scherm­afbeelding 2023-08-08 om 12 52 25" src="https://github.com/anoukbruinn/performance-matters-performance-audit/assets/112856687/d5891e4e-c23a-4696-a0f0-0c8b6a1ac63a">
+
+
 ## Metrics
 
 ### LCP 
