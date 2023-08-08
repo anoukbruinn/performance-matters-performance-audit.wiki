@@ -21,6 +21,9 @@ De uitkomst hiervan is te zien op deze pagina.
 <img width="700" alt="Scherm­afbeelding 2023-08-08 om 12 52 25" src="https://github.com/anoukbruinn/performance-matters-performance-audit/assets/112856687/d5891e4e-c23a-4696-a0f0-0c8b6a1ac63a">
 
 
+<img width="700" alt="Scherm­afbeelding 2023-08-08 om 12 53 58" src="https://github.com/anoukbruinn/performance-matters-performance-audit/assets/112856687/4bd4a662-199e-43f0-b43e-e7e42459f007">
+
+
 ## Metrics
 
 ### LCP 
